@@ -1,0 +1,1 @@
+This is first test entry for Wiki of Blog project in Altkom School
